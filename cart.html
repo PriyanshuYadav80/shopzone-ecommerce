@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - ShopZone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shop<span>Zone</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#products">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="product.html">Featured</a>
+        <a href="cart.html">Cart</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Your cart</p>
+        <h1>Your cart</h1>
+        <p class="section-intro">A sample cart layout built with HTML and CSS. Quantities and totals are fixed text, not calculated by code.</p>
+
+        <div class="cart-layout">
+          <div class="cart-list">
+            <article class="card cart-item">
+              <div class="thumb thumb-blue cart-thumb" aria-hidden="true">&#127911;</div>
+              <div class="cart-item-info">
+                <h2>Wireless Headphones</h2>
+                <p>Tech / Audio</p>
+                <p class="price">&#8377;2,499</p>
+              </div>
+              <p class="qty">Qty: 1</p>
+            </article>
+
+            <article class="card cart-item">
+              <div class="thumb thumb-orange cart-thumb" aria-hidden="true">&#9749;</div>
+              <div class="cart-item-info">
+                <h2>Coffee Mug</h2>
+                <p>Lifestyle / Kitchen</p>
+                <p class="price">&#8377;499</p>
+              </div>
+              <p class="qty">Qty: 2</p>
+            </article>
+          </div>
+
+          <aside class="card summary-box">
+            <h2>Order summary</h2>
+            <div class="summary-row">
+              <span>Items</span>
+              <span>3</span>
+            </div>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span>&#8377;3,497</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span>Free</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span>&#8377;3,497</span>
+            </div>
+            <a class="btn" href="#checkout">Proceed to checkout</a>
+            <a class="btn btn-outline" href="index.html#products">Continue shopping</a>
+            <p class="note-text">This is a static demo. No payment or checkout is processed.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 ShopZone. Frontend practice project.</p>
+      <a href="index.html">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
